@@ -1,1 +1,1 @@
-﻿# Warehouse Stock and Purchase Order Management API is a REST API for a small distributor, built with Node.js and Express and using JSON files for storage. It is designed to manage products, suppliers, warehouses, stock levels and purchase orders, including stock receipts, transfers between warehouses and low-stock reports, while preventing negative stock. It is developed as an assigned project for an L&T course.
+
