@@ -1,0 +1,10 @@
+[
+  {
+    "productId": "P101",
+    "name": "Mouse",
+    "sku": "MOU-001",
+    "category": "Electronics",
+    "unitPrice": 300,
+    "reorderLevel": 20
+  }
+]
