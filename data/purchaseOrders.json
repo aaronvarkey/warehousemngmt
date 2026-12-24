@@ -28,5 +28,125 @@
     "status": "received",
     "totalAmount": 15000,
     "orderDate": "2026-12-23T20:06:42.070Z"
+  },
+  {
+    "purchaseOrderId": "901be95a-15fb-4610-8278-202e39f164e5",
+    "supplierId": "7797cf99-73ea-460a-89fe-3a66e2da0e4b",
+    "items": [
+      {
+        "productId": "P101",
+        "quantity": 5,
+        "unitPrice": 300,
+        "receivedQuantity": 0
+      },
+      {
+        "productId": "P102",
+        "quantity": 5,
+        "unitPrice": 50,
+        "receivedQuantity": 0
+      }
+    ],
+    "status": "pending",
+    "totalAmount": 1750,
+    "orderDate": "2026-12-24T17:08:20.514Z"
+  },
+  {
+    "purchaseOrderId": "5fb53c8b-776c-4feb-8cc6-427d3cdf7113",
+    "supplierId": "7797cf99-73ea-460a-89fe-3a66e2da0e4b",
+    "items": [
+      {
+        "productId": "P101",
+        "quantity": 5,
+        "unitPrice": 300,
+        "receivedQuantity": 0
+      },
+      {
+        "productId": "P102",
+        "quantity": 5,
+        "unitPrice": 50,
+        "receivedQuantity": 0
+      }
+    ],
+    "status": "pending",
+    "totalAmount": 1750,
+    "orderDate": "2026-12-24T17:08:26.526Z"
+  },
+  {
+    "purchaseOrderId": "e4f7fff3-ebc8-4e7e-aa1d-1b45283344a9",
+    "supplierId": "7797cf99-73ea-460a-89fe-3a66e2da0e4b",
+    "items": [
+      {
+        "productId": "P101",
+        "quantity": 5,
+        "unitPrice": 300,
+        "receivedQuantity": 0
+      },
+      {
+        "productId": "P102",
+        "quantity": 5,
+        "unitPrice": 50,
+        "receivedQuantity": 0
+      }
+    ],
+    "status": "pending",
+    "totalAmount": 1750,
+    "orderDate": "2026-12-24T17:08:52.378Z"
+  },
+  {
+    "purchaseOrderId": "8e4737a4-64d1-45e8-bdc0-564e86cfe5f7",
+    "supplierId": "7797cf99-73ea-460a-89fe-3a66e2da0e4b",
+    "items": [
+      {
+        "productId": "P101",
+        "quantity": 5,
+        "unitPrice": 300,
+        "receivedQuantity": 0
+      },
+      {
+        "productId": "P102",
+        "quantity": 5,
+        "unitPrice": 50,
+        "receivedQuantity": 0
+      }
+    ],
+    "status": "pending",
+    "totalAmount": 1750,
+    "orderDate": "2026-12-24T17:08:53.083Z"
+  },
+  {
+    "purchaseOrderId": "eca5e1ac-383f-44d3-b7fe-cbab7a62164f",
+    "supplierId": "7797cf99-73ea-460a-89fe-3a66e2da0e4b",
+    "items": [
+      {
+        "productId": "P101",
+        "quantity": 5,
+        "unitPrice": 300,
+        "receivedQuantity": 0
+      },
+      {
+        "productId": "P102",
+        "quantity": 5,
+        "unitPrice": 50,
+        "receivedQuantity": 0
+      }
+    ],
+    "status": "pending",
+    "totalAmount": 1750,
+    "orderDate": "2026-12-24T17:08:53.474Z"
+  },
+  {
+    "purchaseOrderId": "4544ab85-d332-4b3b-afcd-7830447f0e7a",
+    "supplierId": "7797cf99-73ea-460a-89fe-3a66e2da0e4b",
+    "items": [
+      {
+        "productId": "P101",
+        "quantity": 5,
+        "unitPrice": 300,
+        "receivedQuantity": 5
+      }
+    ],
+    "status": "received",
+    "totalAmount": 1500,
+    "orderDate": "2026-12-24T17:10:18.583Z"
   }
 ]

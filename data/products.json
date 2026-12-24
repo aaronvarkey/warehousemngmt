@@ -12,7 +12,7 @@
     "name": "Monitor",
     "sku": "MON-001",
     "category": "Electronics",
-    "unitPrice": 50,
+    "unitPrice": 350,
     "reorderLevel": 100
   }
 ]

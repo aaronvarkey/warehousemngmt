@@ -47,4 +47,35 @@ router.post('/', async (req, res) => {
     res.status(201).json(newProduct);
 });
 
+router.patch('/:id', async (req, res) => {
+    const products = await read('products.json');
+    const product = products.find(p => p.productId === req.params.id);
+    if (!product) return res.status(404).json({ error: 'Product not found' });
+
+    const body = req.body || {};
+    const updated = { ...product };
+
+    for (const field of ['name', 'sku', 'category']) {
+        if (body[field] === undefined) continue;
+        if (typeof body[field] !== 'string' || !body[field]) {
+            return res.status(400).json({ error: `invalid ${field}` });
+        }
+        updated[field] = body[field];
+    }
+    for (const field of ['unitPrice', 'reorderLevel']) {
+        if (body[field] === undefined) continue;
+        if (typeof body[field] !== 'number' || body[field] < 0) {
+            return res.status(400).json({ error: `invalid ${field}` });
+        }
+        updated[field] = body[field];
+    }
+    if (products.some(p => p !== product && p.sku === updated.sku)) {
+        return res.status(409).json({ error: 'SKU already exists' });
+    }
+
+    Object.assign(product, updated);
+    await save('products.json', products);
+    res.json(product);
+});
+
 module.exports = router;

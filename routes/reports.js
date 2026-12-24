@@ -1,3 +1,4 @@
+const { totalStock } = require('../utils/inventoryCalculator');
 const express = require('express');
 const { readData } = require('../utils/store');
 const router = express.Router();
@@ -8,11 +9,7 @@ router.get('/low-stock', async (req, res) => {
     const lowStock = [];
 
     for (const product of products) {
-        // add up this product's stock across all warehouses
-        let total = 0;
-        for (const record of stock) {
-            if (record.productId === product.productId) total += record.quantity;
-        }
+        const total = totalStock(stock, product.productId);
 
         if (total < product.reorderLevel) {
             lowStock.push({ product, availableStock: total, reorderLevel: product.reorderLevel });
