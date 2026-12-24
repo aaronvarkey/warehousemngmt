@@ -22,6 +22,11 @@ router.post('/', async (req, res) => {
         if (!item || !item.productId || !Number.isInteger(item.quantity) || item.quantity <= 0) return res.status(400).json({ error: "each item needs a productId and a positive whole-number quantity" });
     }
 
+    const productIds = items.map(i => i.productId);
+    if (new Set(productIds).size !== productIds.length) {
+        return res.status(400).json({ error: "same product listed twice" });
+    }
+
     const supplierRecord = await readData('suppliers');
     const productRecord = await readData('products');
     const purchaseOrderRecord = await readData('purchaseOrders');
