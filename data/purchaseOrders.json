@@ -1,0 +1,32 @@
+[
+  {
+    "purchaseOrderId": "d7799b28-6a35-4d4f-ac59-69b743403c72",
+    "supplierId": "7797cf99-73ea-460a-89fe-3a66e2da0e4b",
+    "items": [
+      {
+        "productId": "P101",
+        "quantity": 50,
+        "unitPrice": 300,
+        "receivedQuantity": 30
+      }
+    ],
+    "status": "partially_received",
+    "totalAmount": 15000,
+    "orderDate": "2026-12-23T19:57:44.920Z"
+  },
+  {
+    "purchaseOrderId": "96e1573d-13c9-4866-a895-155ab30454a2",
+    "supplierId": "7797cf99-73ea-460a-89fe-3a66e2da0e4b",
+    "items": [
+      {
+        "productId": "P101",
+        "quantity": 50,
+        "unitPrice": 300,
+        "receivedQuantity": 50
+      }
+    ],
+    "status": "received",
+    "totalAmount": 15000,
+    "orderDate": "2026-12-23T20:06:42.070Z"
+  }
+]

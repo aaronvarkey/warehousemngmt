@@ -1,0 +1,14 @@
+[
+  {
+    "warehouseId": "816fb8ba-4d00-440a-b130-ba266b6394ae",
+    "name": "Main",
+    "location": "Kochi",
+    "status": "active"
+  },
+  {
+    "warehouseId": "b232dd9c-42be-4035-b89a-17fb0b99beb6",
+    "name": "Branch",
+    "location": "Kottayam",
+    "status": "active"
+  }
+]

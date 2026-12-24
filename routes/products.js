@@ -5,8 +5,14 @@ const router = express.Router();
 const FILE = 'products.json';
 
 router.get('/', async (req, res) => {
-    const products = await read(FILE);
-    res.json(products);
+    const products = await read('products.json');
+    const { category } = req.query;
+
+    if (!category) return res.json(products);
+
+    res.json(products.filter(p =>
+        p.category?.toLowerCase() === category.toLowerCase()
+    ));
 });
 
 router.get('/:id', async (req, res) => {
